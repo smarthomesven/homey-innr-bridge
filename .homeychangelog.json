@@ -34,5 +34,8 @@
   },
   "1.1.0": {
     "en": "Added light support"
+  },
+  "1.1.1": {
+    "en": "Added a bridge driver with signal strength"
   }
 }
